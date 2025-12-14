@@ -1,0 +1,8 @@
+∙ Add subscriptions archive (@ByteHamster)
+∙ Display tags above subscriptions screen (@ByteHamster)
+∙ Allow copying transcripts (@Mino260806)
+∙ Highlight plain-text links in episode descriptions (@viariable)
+∙ Move (global) subscriptions settings to subscriptions screen (@ByteHamster)
+∙ Handle release stats for multi-per-day podcasts (@tmatale)
+∙ Support cancelling downloads using multi-select (@ByteHamster)
+∙ Plus the usual assortment of bug fixes & improvements!
